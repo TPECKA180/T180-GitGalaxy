@@ -8,7 +8,7 @@ Turn public repository history into a quiet, animated star system. Every reposit
 
 > Early development preview: default-branch release ancestry is implemented; side-branch tags can remain unresolved. Collision-aware large-account layout, GIF/PNG/MP4 export, live GitHub README compatibility, and the complete configurator/viewer remain unfinished or unverified. This is not a 1.0 release.
 
-![Animated TPECKA180 repository galaxy](./assets/gitgalaxy/TPECKA180-galaxy-dark.svg)
+![Animated TPECKA180 repository galaxy](./assets/gitgalaxy/galaxy.svg)
 
 ## Quick Start
 
