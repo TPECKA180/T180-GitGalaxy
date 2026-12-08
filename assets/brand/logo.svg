@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="T180 GitGalaxy logo">
+  <rect width="512" height="512" rx="72" fill="#050916"/>
+  <ellipse cx="256" cy="256" rx="174" ry="66" fill="none" stroke="#8daee7" stroke-width="5"/>
+  <ellipse cx="256" cy="256" rx="138" ry="42" fill="none" stroke="#ffc66f" stroke-width="4"/>
+  <circle cx="256" cy="256" r="49" fill="#ffc977"/>
+  <circle cx="256" cy="256" r="25" fill="#fff4da"/>
+  <circle cx="393" cy="230" r="18" fill="#c4dcff"/>
+  <circle cx="138" cy="282" r="18" fill="#ffeed0"/>
+</svg>

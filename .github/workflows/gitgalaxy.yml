@@ -1,0 +1,26 @@
+name: Update GitHub Galaxy
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate galaxy
+        uses: TPECKA180/T180-GitGalaxy@main
+        with:
+          username: ${{ github.repository_owner }}
+          output-path: assets/gitgalaxy/galaxy.svg
+      - name: Commit only when changed
+        run: |
+          if [[ -n "$(git status --porcelain assets/gitgalaxy/galaxy.svg)" ]]; then
+            git config user.name github-actions[bot]
+            git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+            git add assets/gitgalaxy/galaxy.svg
+            git commit -m "chore: update GitHub galaxy"
+            git push
+          fi

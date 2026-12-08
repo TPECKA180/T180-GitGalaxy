@@ -1,0 +1,1 @@
+This source preview has not yet been released under a license. The author requested MIT as a proposal but reserved final license selection. Do not treat this file as a grant of rights. A distributable release requires the author's confirmation.

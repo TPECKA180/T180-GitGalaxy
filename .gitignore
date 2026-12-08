@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+/reports/TPECKA180-data.json
+/reports/TPECKA180-README-backup.md
+/reports/TPECKA180-preview.png
+/reports/TPECKA180-profile-README-preview.md
+/work/
+/work-site.js

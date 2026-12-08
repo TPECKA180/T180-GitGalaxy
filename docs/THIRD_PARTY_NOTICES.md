@@ -1,0 +1,3 @@
+# Third-party notices
+
+The Python package currently uses only the Python standard library. The optional local product-art generation script uses Pillow, but Pillow is not a runtime dependency. PNG assets were rasterized with the locally installed Segoe UI font; the font file is not redistributed. The repository workflows refer to GitHub-maintained `actions/checkout`, `actions/setup-python`, `actions/configure-pages`, `actions/upload-pages-artifact`, and `actions/deploy-pages` Actions. Their licenses and version policies remain those of their respective upstream repositories. No third-party code is vendored in this preview.
