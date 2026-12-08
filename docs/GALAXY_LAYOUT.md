@@ -1,5 +1,5 @@
 # Galaxy layout
 
-Repository systems use a deterministic near-square matrix with a small per-repository position offset. Cell dimensions reserve room for each system; nested release orbits are scaled to the cell footprint as release count grows. The radial, slightly elliptical orbital tracks retain the star at the system center. Release planets start at deterministically spread phases, and their horizontal labels travel with them.
+Repository stars are scattered across the canvas with a deterministic maximin layout seeded by repository ID. The generator samples irregular positions and favors candidates farther from existing systems, so the galaxy does not form rows or columns. Orbit size adapts to account size and release count so the systems stay within the viewing area.
 
-This compact layout is intended for profile images and small/medium accounts. It is not a full collision solver: very long release tags and accounts with many repositories can still make labels crowded. The output shows up to eight recent releases per system and up to four satellites per release, while title metadata retains full counts.
+Planet phases spread across each system; release labels follow a wider matching orbit at the same phase and period. The compact layout is intended for profile images and small/medium accounts, not general circle-packing. Very long tags and large accounts can still crowd labels. The output shows up to eight recent releases per system and up to four satellites per release, while title metadata retains full counts.

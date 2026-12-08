@@ -55,28 +55,37 @@ def _comet_path(seed: str, width: int, height: int) -> tuple[str, float, float]:
     return f"M{x1:.1f},{y1:.1f} Q{cx:.1f},{cy:.1f} {x2:.1f},{y2:.1f}", angle, length
 
 
+def _layout_positions(repos: list[dict], width: int, height: int) -> list[tuple[float, float]]:
+    """Place systems in a deterministic, irregular star field with maximin spacing."""
+    margin_x, margin_y = width * .18, height * .24
+    points: list[tuple[float, float]] = []
+    for i, repo in enumerate(repos):
+        key = str(repo.get("id") or repo.get("full_name") or repo.get("name", i))
+        best: tuple[float, float] | None = None
+        best_score = -1.0
+        for attempt in range(96):
+            seed = f"{key}:layout:{attempt}"
+            x = margin_x + _unit(seed + ":x") * (width - 2 * margin_x)
+            y = margin_y + _unit(seed + ":y") * (height - 2 * margin_y)
+            spacing = min(math.hypot(x - px, y - py) for px, py in points) if points else min(width, height)
+            score = spacing + _unit(seed + ":tie") * .01
+            if score > best_score:
+                best, best_score = (x, y), score
+        points.append(best or (width / 2, height / 2))
+    return points
+
+
 def render(data: dict, width: int = 1200, height: int = 600, theme: str = "deep-space", animated: bool = True, speed: float = 1.0) -> str:
     bg1, bg2, fg, muted = THEMES.get(theme, THEMES["deep-space"])
     repos = sorted(data.get("repositories", []), key=lambda r: (r.get("id", 0), r.get("name", "")))
     n = max(1, len(repos))
-    # Pick a compact near-square matrix while avoiding empty grid cells. This
-    # reserves real breathing room for each animated system as account size grows.
-    layouts = []
-    for columns in range(1, n + 1):
-        rows = math.ceil(n / columns)
-        cell_ratio = (width / columns) / (height / rows)
-        score = abs(math.log(max(.01, cell_ratio))) + .35 * (columns * rows - n)
-        layouts.append((score, columns, rows))
-    _, columns, rows = min(layouts)
+    positions = _layout_positions(repos, width, height)
     items: list[str] = []
     speed = max(.2, float(speed))
 
     for i, repo in enumerate(repos):
         repo_key = str(repo.get("id") or repo.get("full_name") or repo.get("name", i))
-        column, row = i % columns, i // columns
-        cell_width, cell_height = width / columns, height / rows
-        x = (column + .5) * cell_width + (_unit(repo_key + ":layout-x") - .5) * cell_width * .08
-        y = (row + .5) * cell_height + (_unit(repo_key + ":layout-y") - .5) * cell_height * .08
+        x, y = positions[i]
         radius = star_radius(repo.get("commits", 0))
         commit_label = f"≥{repo.get('commits', 0):,}" if repo.get("commit_truncated") else f"{repo.get('commits', 0):,}"
         color, _ = stellar_color(repo.get("languages", {}))
@@ -86,7 +95,7 @@ def render(data: dict, width: int = 1200, height: int = 600, theme: str = "deep-
         orbit_base = max(44.0, radius + 28)
         orbit_step = max(18.0, min(24.0, radius * .95))
         max_orbit = orbit_base + max(0, len(releases) - 1) * orbit_step + (10 if repo.get("unreleased_count", 0) else 0)
-        orbit_scale = min(1.0, (cell_width * .45) / max_orbit, (cell_height * .44) / max_orbit)
+        orbit_scale = min(1.0, (width * .17) / max_orbit, (height * .17) / max_orbit)
         orbit_scale = max(.42, orbit_scale)
         orbit_base *= orbit_scale
         orbit_step *= orbit_scale

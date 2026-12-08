@@ -14,7 +14,7 @@
 
 ### Changed
 
-- Reorganized repository systems into a deterministic, adaptive near-square layout with per-cell orbit scaling.
+- Scattered repository stars with deterministic maximin spacing; orbit size adapts to account/release density.
 - Refreshed all six animated theme examples, the static fallback, and the Pages sample using current public TPECKA180 data.
 - Expanded SVG animation tests and documented GitHub README compatibility.
 

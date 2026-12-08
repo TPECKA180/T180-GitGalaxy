@@ -17,7 +17,7 @@ The million-commit check exercises deduplication/result handling with an empty r
 
 ## 1.1.0-beta.1 renderer snapshot
 
-- Refreshed account snapshot: 6 public non-fork repositories, 347 unique default-branch commits, 20 releases, 104 release assignments and 243 unreleased commits.
-- Animated dark SVG: 45,906 bytes. Static fallback: 21,251 bytes.
+- Refreshed account snapshot: 6 public non-fork repositories, 348 unique default-branch commits, 20 releases, 104 release assignments and 244 unreleased commits.
+- Animated dark SVG: 46,116 bytes. Static fallback: 21,290 bytes.
 - Automated suite: 13 tests passing; all six animated theme examples and the static SVG parse successfully.
 - These are sample-artifact measurements, not upper bounds for larger accounts.
