@@ -5,5 +5,5 @@
 - Layout is deterministic spiral placement, not collision-aware circle packing. Very large accounts may have overlaps in the compact output.
 - The generated SVG was loaded in a live GitHub README at 1200×600. Motion over time has not been measured across frames; SMIL behavior should be treated as unverified. Static SVG is available as fallback.
 - GIF, PNG, MP4, detailed interactive viewer and full configurator are not implemented.
-- GitHub Actions completed real generation and write runs. The Action excludes its own generated commit to prevent self-inflating history; post-fix idempotence still needs a second unchanged run.
+- GitHub Actions completed two post-fix generation runs. The Action excludes its own generated commit; the unchanged second run completed without creating a commit.
 - GitHub Pages deployed successfully and returned HTTP 200.

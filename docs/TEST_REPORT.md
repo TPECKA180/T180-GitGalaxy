@@ -9,4 +9,4 @@ Local checks on 2026-12-08:
 - Checked generated user SVG source for product/author branding: automated test passed.
 - One-million-record synthetic unreleased-commit smoke path: passed; output count matched input count.
 
-Verified live: the SVG loaded visibly in the public GitHub README at 1200×600; the Pages site returned HTTP 200; GitHub Actions tests and one end-to-end generator run succeeded. Motion over time and refresh idempotence after the self-commit exclusion fix are still pending. GIF/PNG/MP4 output, the full complex Git-history matrix, and million-node DAG/layout performance are not verified. The project is an early preview and not a 1.0 release.
+Verified live: the SVG loaded visibly in the public GitHub README at 1200×600; the Pages site returned HTTP 200; the GitHub Actions test workflow passed; and two end-to-end generator runs after the self-commit exclusion fix completed with no extra commit on the unchanged second run. Motion over time was not measured. GIF/PNG/MP4 output, the full complex Git-history matrix, and million-node DAG/layout performance are not verified. The project is an early preview and not a 1.0 release.
