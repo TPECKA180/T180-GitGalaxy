@@ -15,9 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: TPECKA180/T180-GitGalaxy@main
+      - uses: TPECKA180/T180-GitGalaxy@v1.1.0-beta.1
         with:
           username: ${{ github.repository_owner }}
+          speed: '1.0'
       - run: |
           if [[ -n "$(git status --porcelain assets/gitgalaxy/galaxy.svg)" ]]; then
             git config user.name github-actions[bot]
@@ -30,4 +31,4 @@ jobs:
 
 Run the workflow once, then add `![My GitHub Galaxy](./assets/gitgalaxy/galaxy.svg)` to the profile README.
 
-Pin the action to a reviewed version tag for reproducible use after a versioned release exists.
+This example pins the beta tag for reproducible use. Replace it with a later stable tag when one is available.

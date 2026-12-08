@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "t180-gitgalaxy"
-version = "0.1.0"
+version = "1.1.0b1"
 description = "Render public GitHub repository histories as self-contained animated galaxies."
 readme = "README.md"
 requires-python = ">=3.10"

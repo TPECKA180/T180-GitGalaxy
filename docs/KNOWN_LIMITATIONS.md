@@ -1,9 +1,10 @@
 # Known limitations
 
-- Commit counts use the paginated default-branch API list, which can be expensive. A safety cap of 50,000 commits per repository reports truncation; inaccessible/private data is not included.
-- Release tags are resolved to the default-branch commit graph when possible. Side-branch tags and capped histories remain unresolved/incomplete and are reported in the JSON snapshot.
-- Layout is deterministic spiral placement, not collision-aware circle packing. Very large accounts may have overlaps in the compact output.
-- The generated SVG was loaded in a live GitHub README at 1200×600. Motion over time has not been measured across frames; SMIL behavior should be treated as unverified. Static SVG is available as fallback.
-- GIF, PNG, MP4, detailed interactive viewer and full configurator are not implemented.
-- GitHub Actions completed two post-fix generation runs. The Action excludes its own generated commit; the unchanged second run completed without creating a commit.
-- GitHub Pages deployed successfully and returned HTTP 200.
+- Commit counts cover the paginated default-branch API list, up to 50,000 commits per repository. Private/inaccessible data is not included.
+- Side-branch release tags and histories beyond the API cap can remain unresolved or incomplete; see the JSON snapshot.
+- Layout is compact rather than a general circle-packing solver. Very long tags and large accounts can still crowd labels.
+- Ambient comets are decorative flights seeded by account identity; they do not represent individual commits.
+- SVG is the only output format. GIF, PNG and MP4 export are not implemented.
+- The site configurator creates workflow and README snippets; a full interactive galaxy editor/viewer is not implemented.
+- Static mode is the reliable fallback for hosts that disable SVG animation or for reduced-motion preferences.
+- The beta includes no LICENSE file and grants no license. The author has not selected licensing terms.

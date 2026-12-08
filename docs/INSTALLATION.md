@@ -6,4 +6,4 @@
 4. Add `![My GitHub Galaxy](./assets/gitgalaxy/galaxy.svg)` to your profile `README.md`.
 5. The schedule refreshes daily. If there are no visual data changes, no commit is created.
 
-The workflow needs `contents: write` to commit the generated image. Public profile data can be fetched without a personal access token. Set the optional `github-token` input to `${{ github.token }}` if you need higher API limits. This output is a self-contained SVG; GIF, PNG and MP4 export are not implemented in this version.
+The workflow needs `contents: write` to commit the generated image. Public profile data can be fetched without a personal access token. Set the optional `github-token` input to `${{ github.token }}` if you need higher API limits. This beta outputs self-contained SVG; GIF, PNG and MP4 export are not implemented.

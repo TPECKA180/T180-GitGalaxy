@@ -14,3 +14,10 @@
 - Synthetic one-million-commit smoke path with no releases: 0.586 seconds; all one million were returned in the unreleased set.
 
 The million-commit check exercises deduplication/result handling with an empty release graph; it does not measure a million-node parent DAG. Memory, browser rendering, GIF/MP4 output, full layout scale, and hosted Actions timing have not been measured. These figures are local measurements, not targets or platform guarantees.
+
+## 1.1.0-beta.1 renderer snapshot
+
+- Refreshed account snapshot: 6 public non-fork repositories, 347 unique default-branch commits, 20 releases, 104 release assignments and 243 unreleased commits.
+- Animated dark SVG: 45,906 bytes. Static fallback: 21,251 bytes.
+- Automated suite: 13 tests passing; all six animated theme examples and the static SVG parse successfully.
+- These are sample-artifact measurements, not upper bounds for larger accounts.

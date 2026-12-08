@@ -21,6 +21,8 @@ def main(argv=None):
     args = p.parse_args(argv)
     if not (320 <= args.width <= 4000 and 180 <= args.height <= 2400):
         p.error("width must be 320..4000 and height 180..2400")
+    if not (.2 <= args.speed <= 4):
+        p.error("speed must be 0.2..4")
     token = os.environ.get("GITHUB_TOKEN")
     try:
         if args.data:

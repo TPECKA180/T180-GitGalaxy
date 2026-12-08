@@ -20,6 +20,10 @@ inputs:
     description: Image height in pixels
     required: false
     default: '600'
+  speed:
+    description: Global motion speed multiplier (0.2–4)
+    required: false
+    default: '1.0'
   static:
     description: Generate a static SVG instead of animated SVG
     required: false
@@ -54,6 +58,7 @@ runs:
         INPUT_THEME: ${{ inputs.theme }}
         INPUT_WIDTH: ${{ inputs.width }}
         INPUT_HEIGHT: ${{ inputs.height }}
+        INPUT_SPEED: ${{ inputs.speed }}
         INPUT_STATIC: ${{ inputs.static }}
         INPUT_FORKS: ${{ inputs.include-forks }}
         INPUT_ARCHIVED: ${{ inputs.include-archived }}
@@ -62,7 +67,7 @@ runs:
       run: |
         python -m pip install --quiet "${GITHUB_ACTION_PATH}"
         export GITHUB_TOKEN="${INPUT_TOKEN:-$GH_TOKEN}"
-        args=(--username "$INPUT_USERNAME" --output "$INPUT_OUTPUT" --theme "$INPUT_THEME" --width "$INPUT_WIDTH" --height "$INPUT_HEIGHT")
+        args=(--username "$INPUT_USERNAME" --output "$INPUT_OUTPUT" --theme "$INPUT_THEME" --width "$INPUT_WIDTH" --height "$INPUT_HEIGHT" --speed "$INPUT_SPEED")
         if [[ "$INPUT_STATIC" == "true" ]]; then args+=(--static); fi
         if [[ "$INPUT_FORKS" == "true" ]]; then args+=(--include-forks); fi
         if [[ "$INPUT_ARCHIVED" == "true" ]]; then args+=(--include-archived); fi

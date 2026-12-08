@@ -6,7 +6,7 @@
 
 Turn public repository history into a quiet, animated star system. Every repository is a star; published releases orbit it as planets. Generated user images contain no generator watermark, author credit, ad, or required backlink.
 
-> Early development preview: default-branch release ancestry is implemented; side-branch tags can remain unresolved. Collision-aware large-account layout, GIF/PNG/MP4 export, live GitHub README compatibility, and the complete configurator/viewer remain unfinished or unverified. This is not a 1.0 release.
+> **1.1.0 beta:** orbital motion now uses deterministic, distinct phases and ellipse-matched paths; release labels follow their planets while remaining horizontal; comets use staggered curved flights and fade at loop boundaries. GitHub README motion was checked live. Large-account label packing, GIF/PNG/MP4 export, and a full interactive viewer remain out of scope for this beta. No license has been selected; this release grants no license.
 
 ![Animated TPECKA180 repository galaxy](./assets/gitgalaxy/galaxy.svg)
 
@@ -27,9 +27,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: TPECKA180/T180-GitGalaxy@main
+      - uses: TPECKA180/T180-GitGalaxy@v1.1.0-beta.1
         with:
           username: ${{ github.repository_owner }}
+          speed: '1.0'
       - run: |
           if [[ -n "$(git status --porcelain assets/gitgalaxy/galaxy.svg)" ]]; then
             git config user.name github-actions[bot]
@@ -73,4 +74,4 @@ See [architecture](docs/ARCHITECTURE.md), [competitor research](docs/COMPETITOR_
 
 ## License
 
-License selection is pending the author's explicit choice. This preview is not released under a license yet.
+License selection is still pending the author's explicit choice. This beta includes no license grant; rights remain reserved.

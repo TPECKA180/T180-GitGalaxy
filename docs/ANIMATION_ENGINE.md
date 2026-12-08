@@ -1,5 +1,7 @@
-# Animation engine
+# Natural cosmic motion
 
-The standalone SVG uses SMIL transforms: release planets orbit their repository star, commit satellites orbit their own planet, stars pulse gently, and asteroids orbit outside the release system. Each release has its own period; speed scales all periods. `--static` removes animation elements. Up to four commit satellites are drawn per planet while the real assigned count remains in SVG title text and the JSON snapshot.
+Each repository and release ID seeds its own deterministic phase, orbit radius, eccentricity, tilt, and period. Planet motion uses a closed SVG ellipse path with `animateMotion`; the drawn ellipse uses the same dimensions and tilt. Release labels are children of their moving planet, with a counter-rotation that keeps text horizontal. First-frame phases are spread across releases instead of starting at one common point.
 
-`prefers-reduced-motion` is not available to self-contained embedded SVG in every host. Static mode is the reliable reduced-motion option. GitHub image proxy support is not yet verified.
+Commit satellites and unreleased-commit asteroids use separate stable phases and periods. Background stars twinkle with varied phases and periods. Curved comets are seeded per account and flight index; each has a different edge pair, control point, duration, tail length, brightness, and delay. The group rotates to the motion tangent so the tail trails the comet. Opacity fades at loop boundaries to hide the return to its start. These ambient comets are decorative and do not claim to represent particular commits.
+
+The output is deterministic: the same data, dimensions, theme, speed, and options produce the same SVG bytes. `--static` removes motion and leaves a still fallback. The `speed` setting accepts 0.2–4.
