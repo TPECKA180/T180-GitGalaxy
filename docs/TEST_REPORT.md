@@ -2,11 +2,11 @@
 
 Local checks on 2026-12-08:
 
-- `python -m pytest -q`: 8 passed.
+- `python -m pytest -q`: 9 passed.
 - `python -m compileall -q src`: passed.
 - Parsed generated SVG with Python's XML parser: passed.
-- Data provenance: public GitHub REST API snapshot for TPECKA180, 5 selected non-fork repos, 341 unique default-branch commits, 20 releases.
+- Data provenance: public GitHub REST API snapshot for TPECKA180, 6 selected non-fork repos, 343 unique default-branch commits, 20 releases, 104 release assignments, 239 unreleased commits, 0 ambiguous assignments, 0 unresolved tags.
 - Checked generated user SVG source for product/author branding: automated test passed.
 - One-million-record synthetic unreleased-commit smoke path: passed; output count matched input count.
 
-Not checked: browser rendering, live GitHub README animation, GitHub Actions consumer installation, GitHub Pages, GIF/PNG/MP4 output, the full complex Git-history matrix in the master prompt, or million-node DAG/layout performance. A browser file URL was rejected by browser security policy, so no browser claim is made. The project is an early preview and not a 1.0 release.
+Verified live: the SVG loaded visibly in the public GitHub README at 1200×600; the Pages site returned HTTP 200; GitHub Actions tests and one end-to-end generator run succeeded. Motion over time and refresh idempotence after the self-commit exclusion fix are still pending. GIF/PNG/MP4 output, the full complex Git-history matrix, and million-node DAG/layout performance are not verified. The project is an early preview and not a 1.0 release.

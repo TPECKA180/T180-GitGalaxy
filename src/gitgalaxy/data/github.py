@@ -16,6 +16,36 @@ class GitHubError(RuntimeError):
     pass
 
 
+def is_generated_galaxy_commit(commit: dict) -> bool:
+    """Keep the Action's own refresh commit out of the history it visualizes."""
+    author = commit.get("author") or {}
+    message = (commit.get("commit") or {}).get("message", "").splitlines()
+    return author.get("login") == "github-actions[bot]" and bool(message) and message[0] == "chore: update GitHub galaxy"
+
+
+def remove_generated_galaxy_commits(commits: list[dict]):
+    """Filter generator commits while bridging their graph edges to their parents."""
+    generated = {c.get("sha") for c in commits if is_generated_galaxy_commit(c)}
+    parents = {c.get("sha"): [p["sha"] for p in c.get("parents", [])] for c in commits}
+
+    def bridge(sha: str):
+        stack, seen, result = [sha], set(), set()
+        while stack:
+            current = stack.pop()
+            if current in seen:
+                continue
+            seen.add(current)
+            if current in generated:
+                stack.extend(parents.get(current, []))
+            else:
+                result.add(current)
+        return sorted(result)
+
+    clean = [c for c in commits if c.get("sha") not in generated]
+    clean_parents = {c["sha"]: sorted({ancestor for parent in parents.get(c["sha"], []) for ancestor in bridge(parent)}) for c in clean}
+    return clean, clean_parents, {sha: bridge(sha) for sha in generated}
+
+
 def get_json(url: str, token: str | None = None):
     headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "T180-GitGalaxy"}
     if token:
@@ -81,14 +111,17 @@ def fetch_account(username: str, token: str | None = None, include_forks: bool =
         base = f"{API}/repos/{quote(owner, safe='')}/{quote(name, safe='')}"
         languages = get_json(base + "/languages", token)
         commits, commit_truncated = paged(base + "/commits", token, limit=50000)
+        commits, commit_parents, generated_bridges = remove_generated_galaxy_commits(commits)
         releases, releases_truncated = paged(base + "/releases", token, limit=10000)
         if not include_prereleases:
             releases = [x for x in releases if not x.get("prerelease", False)]
         releases.sort(key=lambda x: (x.get("published_at") or "", x.get("tag_name") or ""))
-        commit_parents = {c["sha"]: [p["sha"] for p in c.get("parents", [])] for c in commits}
         for release in releases:
             try:
                 release["target_sha"] = resolve_tag(base, release.get("tag_name", ""), token)
+                if release["target_sha"] in generated_bridges:
+                    candidates = generated_bridges[release["target_sha"]]
+                    release["target_sha"] = candidates[0] if len(candidates) == 1 else None
             except GitHubError:
                 release["target_sha"] = None
         release_rows = [{"name": x.get("name") or x.get("tag_name"), "tag": x.get("tag_name"), "published_at": x.get("published_at"), "url": x.get("html_url"), "prerelease": x.get("prerelease", False), "target": x.get("target_commitish"), "target_sha": x.get("target_sha")} for x in releases]
