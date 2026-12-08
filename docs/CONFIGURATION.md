@@ -13,4 +13,4 @@
 | Output path | `--output` | `output-path` | `assets/gitgalaxy/galaxy.svg` |
 | API token | `GITHUB_TOKEN` env var | `github-token` | GitHub Actions token |
 
-Dimensions are validated (320–4000 wide, 180–2400 high). Motion speed accepts 0.2–4. Output format is SVG only in this beta.
+Dimensions are validated (320–4000 wide, 180–2400 high). Motion speed accepts 0.2–4. T180 GitGalaxy 1.1.0 generates animated or static SVG output.

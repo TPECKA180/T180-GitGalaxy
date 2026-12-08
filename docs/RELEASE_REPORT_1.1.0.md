@@ -1,4 +1,4 @@
-# Release report: 1.1.0-beta.1
+# Release report: T180 GitGalaxy 1.1.0
 
 ## Included
 
@@ -18,4 +18,4 @@
 
 ## Release status and remaining limits
 
-This is a beta, not a stable 1.1.0 release. Large-account collision-free label packing, GIF/PNG/MP4 exports, and a full interactive viewer/configurator remain unfinished. The original `v1.1.0-beta.1` tag predates the author's license selection. Current project sources are licensed under Apache-2.0; generated galaxy assets remain free of advertising, watermarks, generator-author attribution, and required backlinks.
+T180 GitGalaxy 1.1.0 is the stable release. The released generator outputs animated or static SVG. It does not include GIF/PNG/MP4 export or a full interactive galaxy editor/viewer, and very large accounts or long release tags can crowd labels. Source code and documentation use Apache-2.0; generated galaxy assets remain free of advertising, watermarks, generator-author attribution, and required backlinks.

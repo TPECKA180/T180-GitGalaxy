@@ -1,0 +1,49 @@
+# T180 GitGalaxy 1.1.0 — Full Project Context
+
+T180 GitGalaxy is a stable Python command-line tool and composite GitHub Action created by TPECKA180 (ТРЕСКА180). It turns public GitHub repository history into a self-contained SVG galaxy.
+
+## Verified links
+
+- Website: https://tpecka180.github.io/T180-GitGalaxy/
+- Source repository: https://github.com/TPECKA180/T180-GitGalaxy
+- Stable release: https://github.com/TPECKA180/T180-GitGalaxy/releases/tag/1.1.0
+- GitHub Marketplace: https://github.com/marketplace/actions/t180-gitgalaxy
+- Installation: https://github.com/TPECKA180/T180-GitGalaxy/blob/main/docs/INSTALLATION.md
+- Configuration: https://github.com/TPECKA180/T180-GitGalaxy/blob/main/docs/CONFIGURATION.md
+- Known limitations: https://github.com/TPECKA180/T180-GitGalaxy/blob/main/docs/KNOWN_LIMITATIONS.md
+- Author: https://github.com/TPECKA180
+
+## Install the Action
+
+Pin the stable tag exactly, without a `v` prefix:
+
+```yaml
+- uses: TPECKA180/T180-GitGalaxy@1.1.0
+  with:
+    username: ${{ github.repository_owner }}
+    theme: deep-space
+    width: '1200'
+    height: '600'
+    speed: '1.0'
+```
+
+## What it renders
+
+- Public repositories become stars, with deterministic color and size based on public repository data.
+- Published GitHub releases orbit as planets. Their labels follow the orbital path and remain horizontal.
+- Commits associated with releases and unreleased commits appear as orbiting satellites and asteroids.
+- Background stars twinkle and decorative comets cross the scene.
+- Six themes, custom dimensions, speed control, static SVG output, optional fork/archive inclusion, and prerelease support are available.
+- The generator uses public GitHub REST data. A token can be supplied to raise API limits.
+
+## User image policy
+
+User-generated galaxy SVGs have no advertising, watermarks, generator-author name, or required backlink. The project is Apache-2.0 licensed; this image policy does not insert source attribution into generated images.
+
+## License and attribution
+
+T180 GitGalaxy source code and project documentation are licensed under Apache License 2.0. Original creator and developer: TPECKA180 (ТРЕСКА180). See the repository `LICENSE`, `NOTICE`, and `AUTHORS.md` files.
+
+## Boundaries
+
+T180 GitGalaxy 1.1.0 generates animated or static SVG. It does not provide GIF, PNG, or MP4 export or a full interactive galaxy editor. Layout is compact rather than a general circle-packing solver; very large accounts or long release labels can crowd the view. Counts and release attribution follow the documented GitHub API and commit-graph limits.

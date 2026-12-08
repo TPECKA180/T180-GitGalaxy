@@ -15,7 +15,7 @@
 
 The million-commit check exercises deduplication/result handling with an empty release graph; it does not measure a million-node parent DAG. Memory, browser rendering, GIF/MP4 output, full layout scale, and hosted Actions timing have not been measured. These figures are local measurements, not targets or platform guarantees.
 
-## 1.1.0-beta.1 renderer snapshot
+## T180 GitGalaxy 1.1.0 renderer snapshot
 
 - Refreshed account snapshot: 6 public non-fork repositories, 348 unique default-branch commits, 20 releases, 104 release assignments and 244 unreleased commits.
 - Animated dark SVG: 46,116 bytes. Static fallback: 21,290 bytes.

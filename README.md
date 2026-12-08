@@ -8,7 +8,7 @@ Originally created and developed by [TPECKA180 (ТРЕСКА180)](https://github
 
 Turn public repository history into a quiet, animated star system. Every repository is a star; published releases orbit it as planets. User-generated galaxies remain free of ads, watermarks, the generator author's name, and required backlinks.
 
-> **1.1.0 beta:** orbital motion now uses deterministic, distinct phases and ellipse-matched paths; release labels follow their planets while remaining horizontal; comets use staggered curved flights and fade at loop boundaries. GitHub README motion was checked live. Large-account label packing, GIF/PNG/MP4 export, and a full interactive viewer remain out of scope for this beta.
+> **T180 GitGalaxy 1.1.0:** orbital motion uses deterministic phases and ellipse-matched paths; release labels follow their planets while remaining horizontal; comets use staggered curved flights and fade at loop boundaries. The generator produces self-contained animated SVG galaxies. See [known limitations](docs/KNOWN_LIMITATIONS.md) for current scope.
 
 ![Animated TPECKA180 repository galaxy](./assets/gitgalaxy/galaxy.svg)
 
@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: TPECKA180/T180-GitGalaxy@v1.1.0-beta.1
+      - uses: TPECKA180/T180-GitGalaxy@1.1.0
         with:
           username: ${{ github.repository_owner }}
           speed: '1.0'
@@ -48,6 +48,12 @@ Run the workflow once, then add this to `README.md`:
 ```
 
 For full setup and limitations, see [Installation](docs/INSTALLATION.md) and [Known limitations](docs/KNOWN_LIMITATIONS.md).
+
+## Project links
+
+- [T180 GitGalaxy website](https://tpecka180.github.io/T180-GitGalaxy/)
+- [T180 GitGalaxy on GitHub](https://github.com/TPECKA180/T180-GitGalaxy)
+- [T180 GitGalaxy on GitHub Marketplace](https://github.com/marketplace/actions/t180-gitgalaxy)
 
 ## Generate locally
 

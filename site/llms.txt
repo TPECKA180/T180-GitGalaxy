@@ -1,0 +1,25 @@
+# T180 GitGalaxy
+
+> T180 GitGalaxy 1.1.0 is a stable Python CLI and reusable GitHub Action that renders public GitHub repository histories as self-contained animated SVG galaxies.
+
+- Project website: https://tpecka180.github.io/T180-GitGalaxy/
+- GitHub source: https://github.com/TPECKA180/T180-GitGalaxy
+- GitHub Marketplace: https://github.com/marketplace/actions/t180-gitgalaxy
+- Stable Action reference: TPECKA180/T180-GitGalaxy@1.1.0
+- Installation guide: https://github.com/TPECKA180/T180-GitGalaxy/blob/main/docs/INSTALLATION.md
+- Full project context: https://tpecka180.github.io/T180-GitGalaxy/llms-full.txt
+- License: Apache-2.0
+- Original creator and developer: TPECKA180 (ТРЕСКА180)
+- Author profile: https://github.com/TPECKA180
+
+## Product
+
+Repositories become stars, published releases become orbiting planets, and release-associated commits are shown as satellites. Output can be animated or static SVG. The Action supports themes, dimensions, animation speed, fork and archive inclusion, prereleases, and an optional GitHub token.
+
+## Output policy
+
+Generated user galaxies contain no ads, watermarks, generator-author name, or required backlinks.
+
+## Scope
+
+Very large accounts and long release tags can crowd labels. Raster and video exports and a full interactive galaxy editor are not included.

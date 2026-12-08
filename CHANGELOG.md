@@ -1,12 +1,6 @@
 # Changelog
 
-## Unreleased
-
-- Added the Apache License 2.0, author attribution, and project NOTICE.
-- Updated package and GitHub project metadata to identify the original creator and license.
-- Reaffirmed that generated user galaxies contain no ads, watermarks, generator-author name, or required backlinks.
-
-## 1.1.0-beta.1 — 2026-12-08
+## T180 GitGalaxy 1.1.0 — 2026-12-08
 
 ### Added
 
@@ -24,7 +18,9 @@
 - Refreshed all six animated theme examples, the static fallback, and the Pages sample using current public TPECKA180 data.
 - Expanded SVG animation tests and documented GitHub README compatibility.
 
-### Limits
+### Scope
 
-- This is a beta because collision-free large-account label packing, GIF/PNG/MP4 output, and a full interactive viewer remain unfinished.
-- No license has been selected or granted; all rights remain reserved.
+- Output is self-contained animated SVG. GIF/PNG/MP4 export is not part of this release.
+- Layout is compact rather than a general circle-packing solver; very large accounts and long tags can crowd labels.
+- The site configurator creates workflow and README snippets; a full interactive galaxy editor/viewer is not included.
+- Source code and documentation are licensed under Apache-2.0. User-generated galaxy assets have no ads, watermarks, generator-author name, or required backlink.

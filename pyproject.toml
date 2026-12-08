@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "t180-gitgalaxy"
-version = "1.1.0b1"
+version = "1.1.0"
 description = "Render public GitHub repository histories as self-contained animated galaxies."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -14,7 +14,7 @@ license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
 keywords = ["github", "galaxy", "svg", "visualization", "animation"]
 classifiers = [
-  "Development Status :: 4 - Beta",
+  "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Developers",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
