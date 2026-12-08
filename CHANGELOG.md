@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added the Apache License 2.0, author attribution, and project NOTICE.
+- Updated package and GitHub project metadata to identify the original creator and license.
+- Reaffirmed that generated user galaxies contain no ads, watermarks, generator-author name, or required backlinks.
+
 ## 1.1.0-beta.1 — 2026-12-08
 
 ### Added

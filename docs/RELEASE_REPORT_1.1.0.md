@@ -18,4 +18,4 @@
 
 ## Release status and remaining limits
 
-This is a beta, not a stable 1.1.0 release. Large-account collision-free label packing, GIF/PNG/MP4 exports, and a full interactive viewer/configurator remain unfinished. The GitHub repository has no license grant; the author authorized this beta publication but has not selected a license. Do not interpret the release as an open-source license.
+This is a beta, not a stable 1.1.0 release. Large-account collision-free label packing, GIF/PNG/MP4 exports, and a full interactive viewer/configurator remain unfinished. The original `v1.1.0-beta.1` tag predates the author's license selection. Current project sources are licensed under Apache-2.0; generated galaxy assets remain free of advertising, watermarks, generator-author attribution, and required backlinks.

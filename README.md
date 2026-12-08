@@ -1,12 +1,14 @@
 # T180 GitGalaxy
 
-**Your code. Your stars. Your universe.** · by [TPECKA180](https://github.com/TPECKA180)
+**Your code. Your stars. Your universe.**
+
+Originally created and developed by [TPECKA180 (ТРЕСКА180)](https://github.com/TPECKA180). See [AUTHORS.md](AUTHORS.md) for authorship.
 
 ![T180 GitGalaxy logo](./assets/brand/logo-dark-128.png)
 
-Turn public repository history into a quiet, animated star system. Every repository is a star; published releases orbit it as planets. Generated user images contain no generator watermark, author credit, ad, or required backlink.
+Turn public repository history into a quiet, animated star system. Every repository is a star; published releases orbit it as planets. User-generated galaxies remain free of ads, watermarks, the generator author's name, and required backlinks.
 
-> **1.1.0 beta:** orbital motion now uses deterministic, distinct phases and ellipse-matched paths; release labels follow their planets while remaining horizontal; comets use staggered curved flights and fade at loop boundaries. GitHub README motion was checked live. Large-account label packing, GIF/PNG/MP4 export, and a full interactive viewer remain out of scope for this beta. No license has been selected; this release grants no license.
+> **1.1.0 beta:** orbital motion now uses deterministic, distinct phases and ellipse-matched paths; release labels follow their planets while remaining horizontal; comets use staggered curved flights and fade at loop boundaries. GitHub README motion was checked live. Large-account label packing, GIF/PNG/MP4 export, and a full interactive viewer remain out of scope for this beta.
 
 ![Animated TPECKA180 repository galaxy](./assets/gitgalaxy/galaxy.svg)
 
@@ -74,4 +76,6 @@ See [architecture](docs/ARCHITECTURE.md), [competitor research](docs/COMPETITOR_
 
 ## License
 
-License selection is still pending the author's explicit choice. This beta includes no license grant; rights remain reserved.
+The T180 GitGalaxy source code and project documentation are licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for project attribution.
+
+Generated galaxy assets contain no advertising, watermarks, generator-author name, or required backlink. This output policy does not add attribution requirements to user-generated galaxy assets.

@@ -1,1 +1,0 @@
-No license has been selected. The author proposed MIT earlier but reserved the final choice. The author has authorized the `v1.1.0-beta.1` release, but this file is not a grant of rights; all rights remain reserved until the author chooses a license.

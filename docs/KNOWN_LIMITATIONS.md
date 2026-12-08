@@ -7,4 +7,4 @@
 - SVG is the only output format. GIF, PNG and MP4 export are not implemented.
 - The site configurator creates workflow and README snippets; a full interactive galaxy editor/viewer is not implemented.
 - Static mode is the reliable fallback for hosts that disable SVG animation or for reduced-motion preferences.
-- The beta includes no LICENSE file and grants no license. The author has not selected licensing terms.
+- The original `v1.1.0-beta.1` tag predates the license selection. Current project sources are licensed under Apache-2.0; generated galaxy assets remain unbranded and require no backlink.

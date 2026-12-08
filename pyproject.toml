@@ -9,6 +9,29 @@ description = "Render public GitHub repository histories as self-contained anima
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
+authors = [{name = "TPECKA180 (ТРЕСКА180)"}]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+keywords = ["github", "galaxy", "svg", "visualization", "animation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Artistic Software",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.urls]
+Homepage = "https://tpecka180.github.io/T180-GitGalaxy/"
+Repository = "https://github.com/TPECKA180/T180-GitGalaxy"
+Issues = "https://github.com/TPECKA180/T180-GitGalaxy/issues"
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
