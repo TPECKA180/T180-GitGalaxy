@@ -1,3 +1,6 @@
+branding:
+  icon: 'star'
+  color: 'purple'
 name: T180 GitGalaxy
 description: Generate an unbranded animated SVG galaxy from public GitHub repository data.
 inputs:
